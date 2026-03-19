@@ -1,0 +1,18 @@
+# Ignore the raw dataset
+data/
+VOCdevkit/
+
+# Ignore all training outputs and logs
+outputs/
+
+# Ignore all PyTorch model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+.env
+venv/
+.ipynb_checkpoints/
