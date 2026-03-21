@@ -32,8 +32,8 @@ def query_next_indices(model, unlabeled_loader, labeled_features, num_classes, d
     with torch.no_grad():
         for imgs, _, idxs in pbar:
             imgs = imgs.to(device)
-            early_logits, final_logits, feats = model(imgs)
-            vi = compute_vi(early_logits.argmax(1), final_logits.argmax(1), num_classes)
+            early_logits_list , final_logits, feats = model(imgs)
+            vi = compute_vi(early_logits_list[-1].argmax(1), final_logits.argmax(1), num_classes)
             avg_feats = F.adaptive_avg_pool2d(feats, (1, 1)).flatten(1)
             all_vi.extend(vi.cpu().numpy())
             all_idxs.extend(idxs.numpy())

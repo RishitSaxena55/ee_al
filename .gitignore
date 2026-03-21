@@ -2,8 +2,6 @@
 data/
 VOCdevkit/
 
-# Ignore all training outputs and logs
-outputs/
 
 # Ignore all PyTorch model checkpoints
 *.pth

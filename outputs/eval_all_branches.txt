@@ -1,0 +1,10 @@
+========================================                                    
+🏆 PER-BRANCH EVALUATION RESULTS 🏆                                         
+========================================                                    
+Exit 1 (Early) : 0.0881 mIoU                                                
+Exit 2 (Early) : 0.1254 mIoU                                                
+Exit 3 (Early) : 0.1023 mIoU          
+Exit 4 (Early) : 0.1754 mIoU          
+Exit 5 (Early) : 0.1908 mIoU  
+----------------------------------------                                    
+Final Exit     : 0.6126 mIoU 
